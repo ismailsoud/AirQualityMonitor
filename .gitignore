@@ -1,0 +1,12 @@
+# secrets
+firmware/include/secrets.h
+.env
+passwd
+
+# build and caches
+.pio/
+__pycache__/
+.venv/
+
+# local course files
+image.png
